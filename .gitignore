@@ -1,0 +1,11 @@
+00_INDEX.md
+99_ログ.md
+TAG.md
+.env
+.env.*
+*.py
+*.pyw
+*.blend
+_tune2_identity.json
+assets/research/*
+!assets/research/ANIMISTA_FREEBSD_LICENSE.txt
